@@ -98,7 +98,7 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 |  `angularVelocity` |  The angular velocity of the cone. |         0.19634954084936207        |
 |  `lengthGrow` |  How much the length grows throughout the effect. |         0.05        |
 |  `radiusGrow` |  How much the radius grows throughout the effect. |         0.006        |
-|  `particlesCone` |  The particle count for the cone itsself. |         180        |
+|  `particlesCone` |  The particle count for the cone itself. (Affects full length of the cone). |         180        |
 |  `randomize` |  Boolean, Whether to randomize the particles instead of it looking like a swirl. |         false        |
-|  `rotation` |  How much the cone rotates |         0        |
+|  `rotation` |  How much the cone rotates around the y-axis. `0.5`, `1`, `1.5`, `2`, `2.5` |         0        |
 
