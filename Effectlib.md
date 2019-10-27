@@ -3,7 +3,6 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 * Effectlib effects are to be placed under the `effects:` of a spell, positions work the same aswell.
 
 **Download Link:** https://dev.bukkit.org/projects/effectlib
-
 *Magicspells 4.0+ Does not require effectlib to be installed.*
 
 **Plugin Source:** https://github.com/Slikey/EffectLib
