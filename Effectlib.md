@@ -1,7 +1,7 @@
 ## Description
 Effectlib is an external plugin used with magicspells and various other plugins. It allows you to create complicated effects in your spells. a lot of people have trouble understanding how to create effects because of how it's all layed out, and what everything does and looks like.
 
-## Effect types:
+# Effect types:
 * `ConeEffect`
 * `DragonEffect`
 * `CylinderEffect`
