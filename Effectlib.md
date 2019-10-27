@@ -100,5 +100,5 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 |  `radiusGrow` |  How much the radius grows throughout the effect. |         0.006        |
 |  `particlesCone` |  The particle count for the cone itsself. |         180        |
 |  `randomize` |  Whether to randomize the particles instead of it looking like a swirl. |         false        |
-|  `rotation` |  How much the cone rotates |         0        |
+|  `rotation` |  Boolean, How much the cone rotates |         0        |
 
