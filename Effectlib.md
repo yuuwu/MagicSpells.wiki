@@ -40,7 +40,7 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 
 ### Effect types:
 * [`ConeEffect`](#Cone)
-* `DragonEffect`
+* [`DragonEffect`](#Dragon)
 * `CylinderEffect`
 * `AnimatedBallEffect`
 * `ArcEffect`
@@ -115,5 +115,6 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 |:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
 |  `arcs` |  Defines how many arcs used. |         20       |
 |  `length` |  How long each arc is |         4        |
-|  `particles` |  How many particles used per arc. |         0.006        |
+|  `particles` |  How many particles used per arc. |         30        |
+
  **Note:** Iterations, length and particle count are important to build this effect nicely.
