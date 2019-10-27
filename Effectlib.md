@@ -87,7 +87,7 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 ---
 ### Cone Effect:
 **Description:** Creates a cone out of a swirl
-[Source Code]https://github.com/Slikey/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/ConeEffect.java
+[Source Code](https://github.com/Slikey/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/ConeEffect.java)
 
 ![Example](https://imgur.com/V33TLTL.png)
 **Example Configuration:** https://hastebin.com/xeneyecehi.css
