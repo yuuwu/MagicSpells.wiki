@@ -102,3 +102,18 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 |  `randomize` |  Boolean, Whether to randomize the particles instead of it looking like a swirl. |         false        |
 |  `rotation` |  How much the cone rotates around the y-axis. `0.5`, `1`, `1.5`, `2`, `2.5` |         0        |
 
+---
+### Dragon:
+**Description:** Creates multiple strands of fire that shoot out as arcs.
+[Source Code](https://github.com/Slikey/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/DragonEffect.java)
+
+![Example](https://i.gyazo.com/99c10bb8c14b2823bdc4b7aac630b2b4.gif)
+**Example Configuration:** https://hastebin.com/raworifeca.cpp
+
+### Configuration:
+| **Option** |                                                         **Description**                                                         | **Default Value** |
+|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+|  `arcs` |  Defines how many arcs used. |         20       |
+|  `length` |  How long each arc is |         4        |
+|  `particles` |  How many particles used per arc. |         0.006        |
+ **Note:** Iterations, length and particle count are important to build this effect nicely.
