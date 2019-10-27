@@ -83,3 +83,9 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 * `VortexEffect`
 * `WaveEffect`
 * `WarpEffect`
+
+---
+### Cone Effect:
+**Description:** Creates a cone out of a swirl
+
+![Example](https://imgur.com/V33TLTL.png)
