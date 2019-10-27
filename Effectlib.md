@@ -35,7 +35,9 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 |   `particleSize`  | Used to scale up or down the size of a particles, currently only works with the redstone particle in 1.13+ |         1        |
 |   `disappearWithOriginEntity`  | Should this effect stop playing if the origin entity becomes invalid? |         false        |
 |   `disappearWithTargetEntity`  | Should this effect stop playing if the target entity becomes invalid? |         false        |
-
+|   `duration`  | How long a spell or effect should last, in milliseconds |         null        |
+|   `type`  | The type of the effect, **delayed**, **instant** or **repeating** |         instant        |
+|   `particleOffsetZ`  | This can be used to apply an z offset to spawned particles |         0        |
 
 ### Effect types:
 * `ConeEffect`
