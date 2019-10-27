@@ -28,7 +28,7 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 |   `offset`  | The x,y,z offset relative to the caster, will not follow where you look |         0,0,0        |
 |   `targetOffset`  | will offset the target location |         0,0,0        |
 |   `yaw`, `yawOffset`  | Used to modify the direction of the origin location |         0        |
-|   `pitch`, `pitchOffset`  | Used to modify the direction of the origin location |         0        |
+|   `pitch`, `pitchOffset`  | Used to modify the direction of the origin location, -90 would make the effect face upwards. |         0        |
 |   `particleOffsetX`  | This can be used to apply an x offset to spawned particles |         0        |
 |   `particleOffsetY`  | This can be used to apply an y offset to spawned particles |         0        |
 |   `particleOffsetZ`  | This can be used to apply an z offset to spawned particles |         0        |
@@ -37,7 +37,6 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 |   `disappearWithTargetEntity`  | Should this effect stop playing if the target entity becomes invalid? |         false        |
 |   `duration`  | How long a spell or effect should last, in milliseconds |         null        |
 |   `type`  | The type of the effect, **delayed**, **instant** or **repeating** |         instant        |
-|   `particleOffsetZ`  | This can be used to apply an z offset to spawned particles |         0        |
 
 ### Effect types:
 * `ConeEffect`
