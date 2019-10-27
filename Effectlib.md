@@ -1,7 +1,41 @@
 ## Description
 Effectlib is an external plugin used with magicspells and various other plugins. It allows you to create complicated effects in your spells. a lot of people have trouble understanding how to create effects because of how it's all layed out, and what everything does and looks like.
 * Effectlib effects are to be placed under the `effects:` of a spell, positions work the same aswell.
+
+**Download Link:** https://dev.bukkit.org/projects/effectlib
+*Magicspells 4.0+ Does not require effectlib to be installed.*
+
+**Plugin Source:** https://github.com/Slikey/EffectLib
+
 ## Configuration
+
+### General Configuration:
+| **Option** |                                                         **Description**                                                         | **Default Value** |
+|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+|  `effectlib` |  Starts a section where you define the effect specific options |         null        |
+|  `class` | Defines the effectlib class |         ""        |
+|   `particle`  | the name of the particle that is displayed. (uses different particle names compared to general magicspells) |         spell_mob         |
+|   `particles`  | the amount of particles that are displayed |         50         |
+|   `color`  | The HEX color of the particle. `REDSTONE`, `SPELL_MOB` and `SPELL_MOB_AMBIENT` particles can be colored.   |         000000        |  
+|   `relativeOffset`  | The x,y,z offset relative to the caster, will follow where you look |         0,0,0        |  
+|   `iterations`  | How many times the effect is played |         500        |  
+|   `period`  | How many ticks in between each iteration |         1        |  
+|   `material`  | Defines the block type to be used in `BLOCK_CRACK`, `BLOCK_DUST` and `FALLING_DUST` |         ""        |  
+|   `materialData`  | The data value of the material being used |         0        |
+|   `speed`  | The speed of the particle |         0        |
+|   `delay`  | a delay before the effect is played (in ticks) |         0        |
+|   `visibleRange`  | display particles to players within this radius |         32        |
+|   `offset`  | The x,y,z offset relative to the caster, will not follow where you look |         0,0,0        |
+|   `targetOffset`  | will offset the target location |         0,0,0        |
+|   `yaw`, `yawOffset`  | Used to modify the direction of the origin location |         0        |
+|   `pitch`, `pitchOffset`  | Used to modify the direction of the origin location |         0        |
+|   `particleOffsetX`  | This can be used to apply an x offset to spawned particles |         0        |
+|   `particleOffsetY`  | This can be used to apply an y offset to spawned particles |         0        |
+|   `particleOffsetZ`  | This can be used to apply an z offset to spawned particles |         0        |
+|   `particleSize`  | Used to scale up or down the size of a particles, currently only works with the redstone particle in 1.13+ |         1        |
+|   `disappearWithOriginEntity`  | Should this effect stop playing if the origin entity becomes invalid? |         false        |
+|   `disappearWithTargetEntity`  | Should this effect stop playing if the target entity becomes invalid? |         false        |
+
 
 ### Effect types:
 * `ConeEffect`
