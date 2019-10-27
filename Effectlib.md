@@ -39,7 +39,7 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 |   `type`  | The type of the effect, **delayed**, **instant** or **repeating** |         instant        |
 
 ### Effect types:
-* [`ConeEffect`](#Cone Effect)
+* [`ConeEffect`](#Cone)
 * `DragonEffect`
 * `CylinderEffect`
 * `AnimatedBallEffect`
@@ -85,7 +85,7 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 * `WarpEffect`
 
 ---
-### Cone Effect:
+### Cone:
 **Description:** Creates a cone out of a swirl
 [Source Code](https://github.com/Slikey/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/ConeEffect.java)
 
