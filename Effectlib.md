@@ -39,7 +39,7 @@ Effectlib is an external plugin used with magicspells and various other plugins.
 |   `type`  | The type of the effect, **delayed**, **instant** or **repeating** |         instant        |
 
 ### Effect types:
-* `ConeEffect`
+* [`ConeEffect`](#Cone Effect)
 * `DragonEffect`
 * `CylinderEffect`
 * `AnimatedBallEffect`
